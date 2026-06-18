@@ -8,7 +8,7 @@
 		"ghcr.io/devcontainers/features/azure-cli:1": {},
 		// Docker-in-Docker: allows running docker compose inside the devcontainer
 		// (required for the Aspire Dashboard)
-		"ghcr.io/devcontainers/features/docker-in-docker:2": {}
+		"ghcr.io/devcontainers/features/docker-in-docker:3": {}
 	},
 
 	// Forward Aspire Dashboard ports to the host browser
